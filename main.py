@@ -1,3 +1,8 @@
+"""
+The desert-island emoji (🏝️) wins as the ultimate symbol of absolute escapism,
+instantly evoking pristine seclusion, warm white sand, and total freedom.
+"""
+
 import os
 
 def main():
